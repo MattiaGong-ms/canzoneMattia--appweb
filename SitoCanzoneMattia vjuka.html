@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canzone modà - Redesign</title>
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #ff4d4d;
+      --accent: #ff0000;
+      --bg: #0f0c29;
+      --glass: rgba(255, 255, 255, 0.05);
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #e0e0e0;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.4);
+      backdrop-filter: blur(10px);
+      padding: 40px 20px;
+      text-align: center;
+      border-bottom: 2px solid var(--primary);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #fff;
+      text-shadow: 0 0 15px rgba(255, 77, 77, 0.5);
+    }
+
+    header h2 {
+      margin-top: 10px;
+      font-weight: 300;
+      font-size: 1.1rem;
+      color: var(--primary);
+    }
+
+    .video-link {
+      display: inline-block;
+      margin: 20px 0;
+      padding: 10px 25px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+    }
+
+    .video-link:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(255, 0, 0, 0.5);
+      background: #ff1a1a;
+    }
+
+    main {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+      flex-grow: 1;
+    }
+
+    section {
+      background: var(--glass);
+      backdrop-filter: blur(5px);
+      padding: 40px;
+      border-radius: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    h3 {
+      color: #fff;
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+      border-bottom: 1px solid var(--glass);
+      padding-bottom: 10px;
+    }
+
+    .strofa {
+      white-space: pre-line;
+      line-height: 1.8;
+      font-size: 1.1rem;
+      color: #f0f0f0;
+      font-style: italic;
+    }
+
+    .analisi-container {
+      margin-top: 30px;
+      padding: 20px;
+      background: rgba(255, 0, 0, 0.05);
+      border-left: 4px solid var(--primary);
+      border-radius: 5px;
+    }
+
+    .nota {
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .nota strong {
+      color: var(--primary);
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    .credits {
+      text-align: center;
+      margin-top: 40px;
+      padding: 20px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+
+    .names {
+      color: var(--primary);
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>La lingua delle canzoni</h1>
+  <h2>Modà – Comincia lo show</h2>
+  <a href="https://www.youtube.com/watch?v=WhvquZvliEk" class="video-link" target="_blank">Link canzone</a>
+</header>
+
+<main>
+  <section>
+    <h3 style="text-align: center;">Analisi della Strofa</h3>
+    
+    <div align="center" class="strofa">
+      Tutti seduti comodi
+      Con i fucili carichi
+      In cerca di nuove vittime
+      Dentro uno schermo immobile
+      Pochi minuti e sarò lì
+      Pronto a schivare i proiettili
+      Di quella armata di diavoli
+      Che vedono solo colpevoli
+      Vivo o morto, tra poco lo saprò
+      Il plotone è pronto a condannarmi o no?
+    </div>
+
+    <div class="analisi-container">
+      <div class="nota">
+        <strong>Rime:</strong> saprò, o no?<br>
+        <strong>Metafore:</strong> Di quella armata di diavoli <br>
+        <strong>Allitterazioni:</strong> proiettili, diavoli, colpevoli <br>
+        <strong>Assonanze (U):</strong> tutti, fucili, nuove <br>
+        <strong>Consonanze (M):</strong> comodi, vittime, schermo, immobile
+      </div>
+    </div>
+  </section>
+
+  <div class="credits">
+    Sito realizzato da:<br>
+    <span class="names">Mattia e Enrik</span>
+  </div>
+</main>
+
+</body>
+</html>
